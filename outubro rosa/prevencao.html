@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Outubro Rosa — Prevenção</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <!-- Cabeçalho CORRETO -->
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="logo.jpg" alt="Logotipo Outubro Rosa" class="logo" />
+      <span class="brand-text">Outubro Rosa</span>
+    </a>
+
+    <nav class="nav">
+      <a href="index.html" class="nav-link">O que é</a>
+      <a href="prevencao.html" class="nav-link active">Prevenção</a>
+      <a href="historias.html" class="nav-link">Histórias</a>
+      <a href="fale.html" class="nav-link">Fale Conosco</a>
+    </nav>
+
+    <!-- Seletor de idioma dentro do header -->
+    <select id="languageSwitcher" aria-label="Selecionar idioma">
+      <option value="pt"> Português</option>
+      <option value="en"> English</option>
+      <option value="en"> Francês</option>
+    </select>
+  </header>
+
+  <section class="hero hero-image" style="background-image:url('img/prevenção-banner.jpg')">
+    <div class="hero-content">
+      <h1>Prevenção e Consequências</h1>
+      <p class="subtitle">Informação responsável para cuidar de quem você ama.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="grid two">
+      <article class="card">
+        <h2>Consequências</h2>
+        <p>
+          O câncer de mama pode trazer impactos físicos e emocionais significativos, como efeitos do tratamento e desafios psicológicos. Apoio familiar e grupos de suporte são fundamentais.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>Prevenção</h2>
+        <ul class="checklist">
+          <li>Manter peso adequado e praticar atividade física.</li>
+          <li>Evitar consumo de álcool.</li>
+          <li>Realizar mamografia regularmente.</li>
+        </ul>
+
+        <!-- Botão WhatsApp centralizado dentro do card -->
+        <div class="button-center">
+          <a href="https://wa.me/5511999999999" target="_blank" class="button primary">
+            Dicas pelo WhatsApp
+          </a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Outubro Rosa — Informação e prevenção caminham juntas.</p>
+  </footer>
+
+  <!-- Se estiver usando tradução, inclua seu script com defer -->
+  <!-- <script src="translate.js" defer></script> -->
+</body>
+</html>
+
